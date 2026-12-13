@@ -1,4 +1,4 @@
-﻿# Olist Data Engineering & Data Warehouse Project
+# Olist Data Engineering & Data Warehouse Project
 
 An end-to-end data engineering project using PySpark and SQL Server to transform Olist e-commerce data into structured datasets and a relational data warehouse.
 
@@ -29,10 +29,6 @@ The warehouse contains customer, order, product, seller, and category dimensions
 ### Entity Relationship Diagram
 
 ![ERD](docs/images/ERD.PNG)
-
-### Monitoring Dashboard
-
-![Grafana Dashboard](docs/images/grafana.PNG)
 
 ## Validation Results
 
