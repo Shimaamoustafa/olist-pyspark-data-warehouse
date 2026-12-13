@@ -1,0 +1,5 @@
+CREATE SCHEMA stg;
+GO
+
+CREATE SCHEMA dw;
+GO

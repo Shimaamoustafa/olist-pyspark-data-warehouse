@@ -1,0 +1,11 @@
+﻿data/
+*.csv
+*.parquet
+*.bak
+*.mdf
+*.ldf
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
