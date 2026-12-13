@@ -1,27 +1,17 @@
-﻿# Olist PySpark Data Warehouse
+﻿
+$ErrorActionPreference = "Stop"
+Set-Location "D:\olist-pyspark-data-warehouse"
 
-An end-to-end data engineering project using PySpark and SQL Server.
+git add README.md
+git commit -m "Improve project README with architecture and results"
 
-## Project Workflow
-- Bronze: Raw Olist CSV data.
-- Silver: Cleaned and transformed Parquet data.
-- Gold: Processed Parquet datasets.
-- Staging: SQL staging tables.
-- Data Warehouse: Dimensions and fact table.
-- Data Quality: SQL validation and quality checks.
+if ($LASTEXITCODE -ne 0) {
+    throw "Commit failed. Check the message above."
+}
 
-## Technologies
-- Python and PySpark
-- Apache Spark
-- Parquet
-- SQL Server
-- SQL
-- Jupyter Notebook
+git push
+if ($LASTEXITCODE -ne 0) {
+    throw "Push failed. Check the message above."
+}
 
-## Repository Structure
-- notebooks/: PySpark processing notebook
-- sql/: Staging, warehouse, and quality-check scripts
-- docs/images/: ERD and Grafana screenshots
-
-## Data
-Raw CSV files and Parquet datasets are excluded from this repository.
+Write-Host "README updated successfully!" -ForegroundColor Green
